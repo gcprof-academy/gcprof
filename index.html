@@ -2,4 +2,225 @@
 <html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>GC_PORTFOLIO</title><meta name="title" content="GC_PORTFOLIO"><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
   "imports": {}
-}</script></head><body><script src="./script.js"></script></body></html>
+}</script></head><body><!-- Incolla questo frammento nel pannello HTML di LiveCodes. -->
+<div id="portfolio-view">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inizio" aria-label="GC Portfolio, inizio">
+        <img id="brand-mark" class="brand-logo" src="https://portfolio.gcprof-academy.com/assets/gc-icon.png" alt="GC" aria-hidden="true" width="38" height="38">
+        <span id="brand-label">GC Portfolio</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" hidden="">
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Navigazione principale">
+        <ul class="nav-list" id="site-navigation"></ul>
+      </nav>
+    </div>
+  </header>
+
+  <p class="preview-banner" id="preview-banner" hidden="">
+    Anteprima locale della bozza
+  </p>
+
+  <main id="contenuto" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-role">
+            Docente di informatica · Ingegnere informatico
+          </p>
+          <h1 id="hero-title">
+            <span id="hero-name">Giuseppe<br>Carnabuci</span><span aria-hidden="true">.</span>
+          </h1>
+          <div class="hero-lede prose" id="hero-body">
+            <p>
+              Insegno informatica e progetto software. Nei miei corsi e nei
+              laboratori, il codice diventa qualcosa da provare, capire e
+              costruire.
+            </p>
+          </div>
+          <div class="actions" id="hero-actions" hidden="">
+            <a class="button button-primary" href="#percorso" id="hero-path">Scopri il mio percorso</a>
+            <a class="button button-secondary" href="#progetti" id="hero-projects">Esplora i progetti</a>
+          </div>
+        </div>
+        <div class="portrait-frame" id="portrait-frame">
+          <img class="portrait" src="https://portfolio.gcprof-academy.com/assets/giuseppe-carnabuci.webp" width="233" height="362" alt="Ritratto di Giuseppe Carnabuci" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="percorso" tabindex="-1" hidden="" aria-labelledby="path-title">
+      <div class="section-heading">
+        <h2 id="path-title">Il mio percorso</h2>
+        <div class="section-copy prose" id="path-body"></div>
+      </div>
+      <div class="path-grid" id="path-grid"></div>
+      <div class="cv-row" id="cv-row">
+        <div>
+          <h3 id="cv-title"></h3>
+          <div id="cv-status" class="prose"></div>
+        </div>
+        <a id="cv-open" class="button button-secondary" href="#cv" hidden=""></a>
+      </div>
+    </section>
+
+    <section class="section projects" id="progetti" tabindex="-1" hidden="" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading projects-heading">
+          <div>
+            <h2 id="projects-title">Progetti</h2>
+            <div class="section-copy prose" id="projects-body"></div>
+          </div>
+          <div id="project-filters" class="filters" role="group" aria-label="Filtra i progetti" hidden=""></div>
+        </div>
+        <p id="project-status" class="project-status" role="status"></p>
+        <div id="project-grid" class="project-grid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="interessi" tabindex="-1" hidden="" aria-labelledby="interests-title">
+      <div class="interests-layout">
+        <div class="interests-copy">
+          <h2 id="interests-title">Chitarra e interessi</h2>
+          <div class="prose" id="interests-body"></div>
+          <div class="actions" id="interests-links" hidden=""></div>
+        </div>
+        <section class="interest-gallery" id="interests-gallery" aria-labelledby="gallery-title" hidden="">
+          <h3 id="gallery-title">Galleria fotografica</h3>
+          <ul class="gallery-track" aria-labelledby="gallery-title"></ul>
+          <div class="gallery-controls" hidden="">
+            <button type="button" class="button button-secondary" data-direction="-1">
+              Precedente
+            </button>
+            <p class="gallery-position" role="status"></p>
+            <button type="button" class="button button-secondary" data-direction="1">
+              Successiva
+            </button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section contact" id="contatti" tabindex="-1" hidden="" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="section-heading">
+          <h2 id="contact-title">Contatti</h2>
+          <div class="section-copy prose" id="contact-body"></div>
+        </div>
+        <div class="actions" id="contact-links" hidden=""></div>
+      </div>
+    </section>
+    <p class="container load-error" id="load-error" role="status" hidden="">
+      Impossibile caricare i contenuti. Ricarica la pagina per riprovare.
+    </p>
+    <noscript><p class="container load-error">
+        Attiva JavaScript per consultare il portfolio. Puoi visitare
+        <a href="https://gcprof-academy.com/" target="_blank" rel="noopener">GCProf Academy</a>.
+      </p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-text">Giuseppe Carnabuci · GC Portfolio</p>
+      <div class="footer-links">
+        <a href="#editor">Editor</a>
+        <a href="#inizio" id="footer-link">Torna all’inizio</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p id="project-dialog-category" class="eyebrow"></p>
+        <h2 id="project-dialog-title"></h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="button button-secondary" autofocus="">
+          Chiudi
+        </button>
+      </form>
+    </div>
+    <div id="project-dialog-summary" class="prose"></div>
+    <h3 id="project-dialog-heading"></h3>
+    <div id="project-dialog-detail" class="prose"></div>
+    <ul id="project-dialog-technologies" class="tag-list" aria-label="Tecnologie"></ul>
+    <div id="project-dialog-links" class="actions"></div>
+  </dialog>
+
+  <template id="project-card-template">
+    <article class="project-card">
+      <div class="project-cover">
+        <img class="cover-image" alt="" loading="lazy">
+        <div class="cover-academy">
+          <img src="https://portfolio.gcprof-academy.com/assets/gcprof-academy.webp" width="231" height="240" alt="" loading="lazy">
+        </div>
+        <div class="cover-lab" aria-hidden="true">
+          <span>GC<br><small>LAB</small></span>
+        </div>
+        <div class="cover-python" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div class="project-card-body">
+        <p class="project-category"></p>
+        <h3></h3>
+        <div class="project-summary prose"></div>
+        <ul class="tag-list" aria-label="Tecnologie"></ul>
+        <button type="button" class="project-open">Leggi il progetto</button>
+      </div>
+    </article>
+  </template>
+</div>
+
+<div id="cv-view" hidden="">
+  <p class="preview-banner" id="cv-preview-banner" hidden="">Anteprima locale del CV</p>
+  <main class="cv-shell" id="cv-main" tabindex="-1">
+    <div class="cv-actions actions">
+      <a class="button button-secondary" id="cv-back" href="#percorso">Torna al portfolio</a>
+      <button class="button button-primary" id="cv-print" type="button" aria-describedby="cv-print-info" hidden="">Esporta in PDF</button>
+    </div>
+    <p id="cv-print-info" class="cv-print-info" hidden="">Nella finestra di stampa scegli “Salva come PDF”. Per una copia pulita, disattiva intestazioni e piè di pagina.</p>
+    <div id="cv-message" class="cv-message prose" role="status">Caricamento del curriculum…</div>
+    <article id="cv-document" class="cv-document prose" aria-label="Curriculum vitae" hidden=""></article>
+    <noscript><p>Attiva JavaScript per visualizzare ed esportare il curriculum.</p></noscript>
+  </main>
+</div>
+
+<div id="editor-view" hidden="">
+  <a class="skip-link" href="#editor-panel">Vai alla scheda</a>
+  <header class="editor-header">
+    <div class="container">
+      <div>
+        <h1 id="editor-title" tabindex="-1">Editor del portfolio</h1>
+        <p>Modifica la bozza, apri l’anteprima e scarica i contenuti da conservare.</p>
+      </div>
+      <div class="actions" id="editor-actions" hidden="">
+        <a class="button button-secondary" href="#inizio">Torna al portfolio</a>
+        <button id="import-json" class="button button-secondary" type="button">Importa contenuti</button>
+        <button id="preview-site" class="button button-secondary" type="button">Anteprima sito</button>
+        <button id="download-json" class="button button-primary" type="button">Scarica contenuti</button>
+        <input id="json-file" type="file" accept=".json,application/json" hidden="">
+      </div>
+    </div>
+  </header>
+  <div class="container editor-layout">
+    <nav id="editor-nav" class="editor-nav" aria-label="Schede dell’editor" hidden="">
+      <button type="button" data-tab="profile">Profilo</button>
+      <button type="button" data-tab="sections">Sezioni</button>
+      <button type="button" data-tab="projects">Progetti</button>
+      <button type="button" data-tab="contact">Contatti</button>
+      <button type="button" data-tab="cv">Curriculum</button>
+    </nav>
+    <main class="editor-main">
+      <p id="editor-status" class="editor-status" role="status">Caricamento dei contenuti…</p>
+      <div id="editor-panel" tabindex="-1" hidden=""></div>
+      <noscript><p>Attiva JavaScript per usare l’editor.</p></noscript>
+    </main>
+  </div>
+</div>
+<script src="./script.js" type="module"></script></body></html>
